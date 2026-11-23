@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MessageFunctions/MessageFunctions.csproj" />
+  <Project Path="MessagingApi/MessagingApi.csproj" />
+</Solution>

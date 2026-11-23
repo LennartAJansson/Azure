@@ -1,0 +1,13 @@
+# Bygg och IDE
+bin/
+obj/
+.vs/
+*.user
+publish/
+app.zip
+.azurefunctions/
+
+# Genereras av skripten (innehåller miljöns namn och lokala lösenord)
+lab-vars.ps1
+.env
+local.settings.json

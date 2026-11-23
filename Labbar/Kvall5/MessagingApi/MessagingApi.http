@@ -1,0 +1,19 @@
+@host = http://localhost:5080
+
+### Hälsa
+GET {{host}}/healthz
+
+### Ett vanligt meddelande
+POST {{host}}/messages
+Content-Type: application/json
+
+{ "text": "Hej från kväll 5" }
+
+### Samma MessageId två gånger (duplicate detection)
+POST {{host}}/messages/duplicate
+Content-Type: application/json
+
+{ "text": "Skickas två gånger, kommer fram en gång" }
+
+### Poison message (hamnar i dead-letter efter tre försök)
+POST {{host}}/messages/poison

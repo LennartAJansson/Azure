@@ -23,7 +23,7 @@ export class Customers {
   protected reload(): void {
     this.loading.set(true);
     this.error.set(null);
-    this.api.list().subscribe({
+    this.api.getAllCustomers().subscribe({
       next: (list) => {
         this.customers.set(list);
         this.loading.set(false);

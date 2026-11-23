@@ -32,7 +32,7 @@ export class CustomerService {
     return `${this.config.apiBaseUrl()}${path}`;
   }
 
-  list(): Observable<Customer[]> {
+  getAllCustomers(): Observable<Customer[]> {
     return this.http.get<Customer[]>(this.url('/customers'));
   }
 
