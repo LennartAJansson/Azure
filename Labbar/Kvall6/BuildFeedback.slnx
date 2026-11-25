@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BuildFeedback.Contracts/BuildFeedback.Contracts.csproj" />
+  <Project Path="BuildFeedback.Function/BuildFeedback.Function.csproj" />
+  <Project Path="Flasher/Flasher.csproj" />
+</Solution>

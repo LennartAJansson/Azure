@@ -1,0 +1,20 @@
+@host = http://localhost:7071
+# Mot Azure: https://<funcapp>.azurewebsites.net och header x-functions-key: <function key>
+
+### Misslyckat bygge, ska tända utgången
+POST {{host}}/api/build-events
+Content-Type: application/json
+
+< ./BuildSampleFailed.json
+
+### Lyckat bygge, ska släcka utgången
+POST {{host}}/api/build-events
+Content-Type: application/json
+
+< ./BuildSample.json
+
+### Ogiltig JSON, ska ge 400
+POST {{host}}/api/build-events
+Content-Type: application/json
+
+{ inte json

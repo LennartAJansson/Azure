@@ -1,0 +1,24 @@
+[Unit]
+Description=Flasher, build feedback via Service Bus
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=notify
+# Innehåller ServiceBus__ConnectionString=... (Listen-policy). chmod 600, ägs av pi.
+EnvironmentFile=/etc/flasher.env
+ExecStart=/usr/bin/dotnet /apps/flasher/Flasher.dll
+WorkingDirectory=/apps/flasher
+User=pi
+Group=pi
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
+
+# sudo cp /apps/flasher/flasher.service /etc/systemd/system/
+# sudo systemctl daemon-reload
+# sudo systemctl enable --now flasher.service
+# systemctl status flasher.service
+# journalctl -u flasher.service -f

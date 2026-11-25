@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+*.user
+local.settings.json
+export.json
+*.env
+export/
+lab-vars.ps1
+publish/

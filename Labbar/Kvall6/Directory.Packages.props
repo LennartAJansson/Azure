@@ -1,0 +1,27 @@
+<Project>
+
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <CentralPackageFloatingVersionsEnabled>true</CentralPackageFloatingVersionsEnabled>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Delat -->
+    <PackageVersion Include="Azure.Messaging.ServiceBus" Version="7.*" />
+
+    <!-- Azure Function (isolated worker) -->
+    <PackageVersion Include="Microsoft.Azure.Functions.Worker" Version="2.*" />
+    <PackageVersion Include="Microsoft.Azure.Functions.Worker.Sdk" Version="2.*" />
+    <PackageVersion Include="Microsoft.Azure.Functions.Worker.Extensions.Http.AspNetCore" Version="2.*" />
+    <PackageVersion Include="Microsoft.Azure.Functions.Worker.Extensions.ServiceBus" Version="5.*" />
+    <PackageVersion Include="Microsoft.Azure.Functions.Worker.ApplicationInsights" Version="2.*" />
+    <PackageVersion Include="Microsoft.ApplicationInsights.WorkerService" Version="2.*" />
+
+    <!-- Flasher (Raspberry Pi) -->
+    <PackageVersion Include="Microsoft.Extensions.Hosting" Version="10.*" />
+    <PackageVersion Include="Microsoft.Extensions.Hosting.Systemd" Version="10.*" />
+    <PackageVersion Include="Microsoft.Extensions.Options.DataAnnotations" Version="10.*" />
+    <PackageVersion Include="System.Device.Gpio" Version="4.*" />
+  </ItemGroup>
+
+</Project>
