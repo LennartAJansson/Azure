@@ -1,0 +1,21 @@
+<Project>
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <!-- Tillåter flytande versioner som 2.* (samma som kväll 6). Utan denna ger NuGet felet NU1011. -->
+    <CentralPackageFloatingVersionsEnabled>true</CentralPackageFloatingVersionsEnabled>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Azure Functions (isolated worker) -->
+    <PackageVersion Include="Microsoft.Azure.Functions.Worker" Version="2.*" />
+    <PackageVersion Include="Microsoft.Azure.Functions.Worker.Sdk" Version="2.*" />
+    <PackageVersion Include="Microsoft.Azure.Functions.Worker.Extensions.Http.AspNetCore" Version="2.*" />
+    <PackageVersion Include="Microsoft.Azure.Functions.Worker.Extensions.ServiceBus" Version="5.*" />
+    <PackageVersion Include="Microsoft.Azure.Functions.Worker.Extensions.SignalRService" Version="2.*" />
+    <PackageVersion Include="Azure.Messaging.ServiceBus" Version="7.*" />
+    <!-- Databas -->
+    <PackageVersion Include="Microsoft.Data.SqlClient" Version="6.*" />
+    <!-- API -->
+    <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="10.*" />
+    <PackageVersion Include="Scalar.AspNetCore" Version="2.*" />
+  </ItemGroup>
+</Project>

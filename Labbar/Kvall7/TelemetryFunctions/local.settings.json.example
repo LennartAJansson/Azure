@@ -1,0 +1,16 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "ServiceBusConnection": "Endpoint=sb://localhost;SharedAccessKeyName=RootManageSharedAccessKey;SharedAccessKey=SAS_KEY_VALUE;UseDevelopmentEmulator=true;",
+    "ServiceBusSendConnection": "Endpoint=sb://localhost;SharedAccessKeyName=RootManageSharedAccessKey;SharedAccessKey=SAS_KEY_VALUE;UseDevelopmentEmulator=true;",
+    "TelemetryTopic": "telemetry",
+    "DeviceKeys": "lokal-testnyckel",
+    "ConnectionStrings__TelemetryDb": "Server=tcp:<server>.database.windows.net,1433;Database=telemetry;Authentication=Active Directory Default;Encrypt=True;Connection Timeout=60;",
+    "AzureSignalRConnectionString": "<hämta med: az signalr key list -g <rg> -n <signalr> --query primaryConnectionString -o tsv>"
+  },
+  "Host": {
+    "CORS": "http://localhost:4200"
+  }
+}

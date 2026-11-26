@@ -1,0 +1,18 @@
+<section class="bar">
+  <span class="badge" [class]="'badge ' + telemetry.status()">{{ statusText[telemetry.status()] }}</span>
+  <span class="meta">
+    {{ telemetry.readings().length }} mätvärden
+    @if (telemetry.devices().length) { · {{ telemetry.devices().join(', ') }} }
+    @if (telemetry.latest(); as l) { · senast {{ l.measuredAt | date: 'HH:mm:ss' }} (seq {{ l.seq }}) }
+  </span>
+</section>
+
+@if (telemetry.error(); as e) {
+  <p class="error" role="alert">{{ e }}</p>
+}
+
+<div class="charts">
+  <app-line-chart title="Temperatur" unit="°C" color="#ff7b54" [readings]="telemetry.readings()" [value]="temperature" />
+  <app-line-chart title="Lufttryck" unit="hPa" color="#4cc9f0" [readings]="telemetry.readings()" [value]="pressure" [decimals]="1" />
+  <app-line-chart title="Luftfuktighet" unit="%" color="#7bd88f" [readings]="telemetry.readings()" [value]="humidity" />
+</div>

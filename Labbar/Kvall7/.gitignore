@@ -1,0 +1,9 @@
+lab-vars.ps1
+publish-api/
+api.zip
+bin/
+obj/
+node_modules/
+dist/
+.angular/
+local.settings.json

@@ -1,0 +1,16 @@
+{
+  "version": "2.0",
+  "extensions": {
+    "serviceBus": {
+      "maxConcurrentCalls": 1,
+      "maxAutoLockRenewalDuration": "00:01:00"
+    }
+  },
+  "logging": {
+    "logLevel": {
+      "default": "Information",
+      "Host.Results": "Warning",
+      "Function": "Information"
+    }
+  }
+}
