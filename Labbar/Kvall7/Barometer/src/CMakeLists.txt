@@ -1,0 +1,20 @@
+idf_component_register(
+    SRCS
+        "main.cpp"
+        "bme280_handler.cpp"
+        "ingest_client.cpp"
+        "sequence.cpp"
+    INCLUDE_DIRS "."
+    REQUIRES
+        esp_wifi
+        esp_event
+        esp_netif
+        esp_timer
+        nvs_flash
+        lwip
+        esp_http_client
+        esp-tls
+        mbedtls
+        esp_driver_i2c
+        esp_driver_gpio
+)
